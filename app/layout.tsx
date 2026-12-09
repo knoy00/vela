@@ -6,8 +6,8 @@ const geist = Geist({ subsets: ['latin'], variable: '--ff-geist' })
 const mono = Geist_Mono({ subsets: ['latin'], variable: '--ff-geist-mono' })
 
 export const metadata: Metadata = {
-  title: 'Vela · Smart control for your air conditioner',
-  description: 'Vela learns your week and runs your split AC only when someone is home. A concept product.',
+  title: 'Varlo · Smart control for your air conditioner',
+  description: 'Varlo learns your week and runs your split AC only when someone is home. A concept product.',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

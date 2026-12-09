@@ -80,7 +80,7 @@ export function Savings() {
             <dd className="mt-1 font-mono text-2xl tabular-nums">{fmt(yearly)}</dd>
           </div>
           <div className="pl-5 pt-5">
-            <dt className="text-sm text-white/55">Vela pays for itself in</dt>
+            <dt className="text-sm text-white/55">Varlo pays for itself in</dt>
             <dd className="mt-1 font-mono text-2xl tabular-nums">
               {payback > 36 ? 'over 3 years' : `${Math.ceil(payback)} months`}
             </dd>

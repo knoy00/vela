@@ -49,7 +49,7 @@ export function Week() {
           <ul className="flex flex-wrap gap-5 text-sm text-neutral-600">
             <li className="flex items-center gap-2"><i className="size-2.5 bg-cool" />Home</li>
             <li className="flex items-center gap-2"><i className="size-2.5 bg-cool-deep" />Sleep</li>
-            <li className="flex items-center gap-2"><i className="size-2.5 border border-dashed border-neutral-400" />Without Vela</li>
+            <li className="flex items-center gap-2"><i className="size-2.5 border border-dashed border-neutral-400" />Without Varlo</li>
           </ul>
         </div>
 
@@ -93,7 +93,7 @@ export function Week() {
 
       <dl className="grid grid-cols-3 border-t border-line lg:grid-cols-1 lg:border-l lg:border-t-0">
         <div className="border-r border-line p-6 lg:border-b lg:border-r-0 md:p-8">
-          <dt className="text-sm text-neutral-500">With Vela</dt>
+          <dt className="text-sm text-neutral-500">With Varlo</dt>
           <dd className="mt-2 font-mono text-3xl tracking-tight md:text-4xl">{used.toFixed(1)}<span className="text-base text-neutral-400"> kWh</span></dd>
         </div>
         <div className="border-r border-line p-6 lg:border-b lg:border-r-0 md:p-8">

@@ -12,7 +12,7 @@ function Wordmark({ className = '' }: { className?: string }) {
         <path d="M2 4 L10 17 L18 4" fill="none" stroke="currentColor" strokeWidth="3" />
         <rect x="8.5" y="1" width="3" height="3" fill="#2a62ff" />
       </svg>
-      vela
+      varlo
     </span>
   )
 }
@@ -30,7 +30,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-white/90 backdrop-blur">
       <div className={`${wrap} flex h-16 items-center justify-between`}>
-        <a href="#top" aria-label="Vela home">
+        <a href="#top" aria-label="Varlo home">
           <Wordmark className="text-2xl" />
         </a>
         <nav aria-label="Main" className="hidden items-center gap-8 text-sm text-neutral-600 md:flex">
@@ -59,7 +59,7 @@ export function Hero() {
               <span className="text-neutral-400">Off when you&apos;re not.</span>
             </h1>
             <p className="mt-8 max-w-md text-lg leading-relaxed text-neutral-600">
-              Vela sits on the wall next to your split AC. It learns when the house is full and when it is empty,
+              Varlo sits on the wall next to your split AC. It learns when the house is full and when it is empty,
               and runs the cooling to match, so your prepaid units last longer.
             </p>
           </div>
@@ -111,7 +111,7 @@ export function WeekSection() {
       <div className={wrap}>
         <Heading
           title={<>Most AC power is spent on an empty house.</>}
-          body="Vela sees when everyone has left and switches the unit off, then has the room cool again before you walk in. Hover the day to see each hour."
+          body="Varlo sees when everyone has left and switches the unit off, then has the room cool again before you walk in. Hover the day to see each hour."
         />
         <div className="mt-14">
           <Week />
@@ -123,11 +123,11 @@ export function WeekSection() {
 
 const FEATURES = [
   { icon: Radar, title: 'Knows when the room is empty', body: 'A presence sensor checks for people, not just movement, so it will not switch off while you sit still and read.' },
-  { icon: DoorOpen, title: 'Notices an open door', body: 'If the temperature jumps while the AC runs, Vela pauses it and tells you a door or window is open.' },
+  { icon: DoorOpen, title: 'Notices an open door', body: 'If the temperature jumps while the AC runs, Varlo pauses it and tells you a door or window is open.' },
   { icon: Droplets, title: 'Keeps humidity down', body: 'In the rainy season it runs dry mode first, which feels cooler at a higher setting.' },
-  { icon: Gauge, title: 'Watches your units', body: 'Enter your meter top-ups and Vela shows how many days of cooling you have left.' },
+  { icon: Gauge, title: 'Watches your units', body: 'Enter your meter top-ups and Varlo shows how many days of cooling you have left.' },
   { icon: BellRing, title: 'Ready before you are', body: 'It learns how long your room takes to cool and starts just early enough.' },
-  { icon: RadioTower, title: 'Works offline', body: 'Your schedule lives on the device. If the internet goes down, Vela keeps going.' },
+  { icon: RadioTower, title: 'Works offline', body: 'Your schedule lives on the device. If the internet goes down, Varlo keeps going.' },
 ]
 
 export function Features() {
@@ -254,10 +254,10 @@ const SPECS = [
 ]
 
 const FAQ = [
-  ['Will it work with my AC?', 'If your unit has a remote control, Vela can almost certainly learn it. Pick the brand during setup, or point your remote at Vela and press a few buttons.'],
-  ['What happens during a power cut?', 'Vela keeps its schedule and the time. When power returns it puts your AC back to what it should be doing.'],
+  ['Will it work with my AC?', 'If your unit has a remote control, Varlo can almost certainly learn it. Pick the brand during setup, or point your remote at Varlo and press a few buttons.'],
+  ['What happens during a power cut?', 'Varlo keeps its schedule and the time. When power returns it puts your AC back to what it should be doing.'],
   ['Does it need the internet?', 'Only for the app. The schedule and sensing run on the device itself.'],
-  ['Can I still use my remote?', 'Yes. Vela notices the change and treats it as a hint about what you like.'],
+  ['Can I still use my remote?', 'Yes. Varlo notices the change and treats it as a hint about what you like.'],
 ]
 
 export function Specs() {
@@ -302,7 +302,7 @@ export function Order() {
     <section id="order" className="scroll-mt-16 bg-ink text-white">
       <div className={`${wrap} grid gap-12 py-24 md:py-32 lg:grid-cols-[1.2fr_1fr] lg:items-end`}>
         <h2 className="text-[clamp(2.8rem,6vw,5.8rem)] font-medium leading-[0.96] tracking-[-0.05em]">
-          Be first when Vela ships.
+          Be first when Varlo ships.
         </h2>
         <form className="w-full">
           <label htmlFor="email" className="text-sm text-white/60">
@@ -324,7 +324,7 @@ export function Footer() {
   return (
     <footer className="overflow-hidden bg-ink text-white">
       <div className={`${wrap} flex flex-wrap items-center justify-between gap-4 border-t border-white/15 py-6 text-sm text-white/55`}>
-        <span>Vela is a concept product, designed and built by Kelvin Yeboah.</span>
+        <span>Varlo is a concept product, designed and built by Kelvin Yeboah.</span>
         <div className="flex gap-6">
           <a href="#week" className="hover:text-white">How it works</a>
           <a href="#savings" className="hover:text-white">Savings</a>
@@ -332,7 +332,7 @@ export function Footer() {
         </div>
       </div>
       <p aria-hidden className={`${wrap} -mb-[3.5vw] select-none text-[27vw] font-semibold leading-[0.8] tracking-[-0.07em] text-white/[0.07]`}>
-        vela
+        varlo
       </p>
     </footer>
   )
